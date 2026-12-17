@@ -19,14 +19,14 @@ Our Home は、Godot 4 で開発しているオープンソースのインディ
 [Godot 4.8](https://godotengine.org/releases/4.8/) を使用して、Windows、Linux、Android、Web 向けにビルドできます。
 
 ## コントリビューション
-WIP！
+準備中！
 
 ## クレジット
 - @ebbithegamer / @Ebbiisback / Ebbi - 制作、リードプログラマー
 
 ## スペシャルサンクス
-WIP！
-……そして何より、Our Home に興味を持ってくれた__あなた__に、心から感謝します。本当に励みになります！
+準備中！
+興味を持ってくれた皆さん、本当にありがとうございます！
 
 ## ライセンス
-WIP！
+準備中！
