@@ -22,7 +22,7 @@ The game can be built using [Godot 4.8](https://godotengine.org/releases/4.8/) f
 WIP!
 
 ## Credits
-- @ebbithegamer / @Ebbiisback / Ebbi - Creator, Lead Programmer
+- [@ebbithegamer](https://github.com/ebbithegamer) / @Ebbiisback / Ebbi - Creator, Lead Programmer
 
 ## Special Thanks
 WIP!
