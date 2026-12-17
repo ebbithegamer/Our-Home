@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dd4fdqn4jtcl3"]
+
+[ext_resource type="Script" uid="uid://bjeqoj6wugohu" path="res://scripts/backend/controller.gd" id="1_qwinu"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_krl60"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_qytyp"]
+
+[node name="Player" type="CharacterBody3D" unique_id=2073565834]
+script = ExtResource("1_qwinu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1844723318]
+shape = SubResource("CapsuleShape3D_krl60")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1219950959]
+mesh = SubResource("CapsuleMesh_qytyp")

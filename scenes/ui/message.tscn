@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dsy7lx1ovqmov"]
+
+[ext_resource type="Script" uid="uid://cen2fa4x50i74" path="res://scripts/backend/msgdata.gd" id="1_gudh3"]
+
+[node name="Message" type="HBoxContainer" unique_id=957762973]
+offset_right = 358.0
+offset_bottom = 23.0
+theme_override_constants/separation = 0
+script = ExtResource("1_gudh3")
+
+[node name="NameBG" type="PanelContainer" parent="." unique_id=1366363529]
+layout_mode = 2
+
+[node name="NameText" type="RichTextLabel" parent="NameBG" unique_id=1720662822]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+bbcode_enabled = true
+text = "ur mom"
+fit_content = true
+autowrap_mode = 0
+
+[node name="MsgBG" type="PanelContainer" parent="." unique_id=62350828]
+layout_mode = 2
+
+[node name="MsgText" type="RichTextLabel" parent="MsgBG" unique_id=1063308250]
+layout_mode = 2
+size_flags_horizontal = 0
+bbcode_enabled = true
+text = "PLAYER: 
+"
+fit_content = true
+autowrap_mode = 0

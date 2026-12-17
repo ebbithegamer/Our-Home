@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://x3jahbshj4gf"]
+
+[ext_resource type="PackedScene" uid="uid://dd4fdqn4jtcl3" path="res://scenes/backend/player.tscn" id="1_wjjii"]
+[ext_resource type="PackedScene" uid="uid://blinihph85mw7" path="res://scenes/ui/chat_menu.tscn" id="2_xuwsx"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_qytyp"]
+sky_top_color = Color(0.8203125, 0.5897382, 0.4655828, 1)
+sky_horizon_color = Color(0.92399925, 0.8586056, 0.8185668, 1)
+ground_horizon_color = Color(0.92399925, 0.8586056, 0.8185668, 1)
+
+[sub_resource type="Sky" id="Sky_ujp4j"]
+sky_material = SubResource("ProceduralSkyMaterial_qytyp")
+
+[sub_resource type="Environment" id="Environment_xpt42"]
+background_mode = 2
+sky = SubResource("Sky_ujp4j")
+
+[sub_resource type="GDScript" id="GDScript_xpt42"]
+
+[node name="TestScene3D" type="Node3D" unique_id=1063085730]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=25180866]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+light_energy = 3.0
+shadow_opacity = 0.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1755485052]
+environment = SubResource("Environment_xpt42")
+
+[node name="Player" parent="." unique_id=2073565834 instance=ExtResource("1_wjjii")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25419128, 0.82684815, 0.24353337)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1243848264]
+use_collision = true
+size = Vector3(20, 0.001, 20)
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=1585832200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0006187, 0, 7.698834)
+
+[node name="Camera3D" type="Camera3D" parent="Marker3D" unique_id=1126613782]
+transform = Transform3D(0.9999719, 0.0033829845, -0.0067075267, -3.5757953e-08, 0.89286816, 0.45031875, 0.0075123496, -0.45030594, 0.89284295, 1.9992137, 4.376094, 2.29466)
+script = SubResource("GDScript_xpt42")
+
+[node name="UILayer" type="CanvasLayer" parent="." unique_id=212416964]
+
+[node name="chat_menu" parent="UILayer" unique_id=1836129168 instance=ExtResource("2_xuwsx")]
