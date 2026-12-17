@@ -6,19 +6,19 @@
 
 # Our Home
 
-## _Our Home_ について
-Our Home は、Godot 4 で開発しているオープンソースのインディー・オンライン交流ゲームです。初代PS時代のレトロな雰囲気や、[WEBFISHING](https://store.steampowered.com/app/3146520/WEBFISHING/) などのモダンな作品からインスピレーションを受けており、古き良きインターネットのような、まったりとしたコミュニティ主導の空気感を目指しています。
+## _Our Home_について
+Our Homeは、Godot 4で作っているオープンソースのインディー向けオンライン交流ゲームです。初代PS時代のレトロな雰囲気や、[WEBFISHING](https://store.steampowered.com/app/3146520/WEBFISHING/)などの最近の作品からも影響を受けつつ、古き良きインターネットみたいな、まったりコミュニティ感あふれる空間を目指しています。
 
-## 開発の進捗
-現在はごく初期のプロトタイプ制作段階です。
+## 進捗
+いまは超初期のプロトタイプを作っている段階です。
 
 ## ダウンロード
-ゲームはこのリポジトリの [GitHub Releases](https://github.com/ebbithegamer/Our-Home/releases) タブから配信される予定です。現在のところ、公開されているリリースはありません。
+リリースできるようになったら、[GitHub Releases](https://github.com/ebbithegamer/Our-Home/releases) から配布する予定です。まだリリースはありません。
 
-## ビルド方法
-[Godot 4.8](https://godotengine.org/releases/4.8/) を使用して、Windows、Linux、Android、Web 向けにビルドできます。
+## ビルド
+[Godot 4.8](https://godotengine.org/releases/4.8/) を使って、Windows、Linux、Android、Web 向けにビルドできます。
 
-## コントリビューション
+## Contributing
 準備中！
 
 ## クレジット
@@ -26,7 +26,7 @@ Our Home は、Godot 4 で開発しているオープンソースのインディ
 
 ## スペシャルサンクス
 準備中！
-興味を持ってくれた皆さん、本当にありがとうございます！
+そしてなにより、Our Homeに興味を持ってくれた皆さん、本当にありがとうございます！すごく嬉しいです！
 
 ## ライセンス
 準備中！
