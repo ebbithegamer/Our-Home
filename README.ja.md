@@ -6,7 +6,7 @@
 
 # Our Home
 
-## _Our Home_について
+## _Our Home_ について
 Our Homeは、Godot 4で作っているオープンソースのインディー向けオンライン交流ゲームです。初代PS時代のレトロな雰囲気や、[WEBFISHING](https://store.steampowered.com/app/3146520/WEBFISHING/)などの最近の作品からも影響を受けつつ、古き良きインターネットみたいな、まったりコミュニティ感あふれる空間を目指しています。
 
 ## 進捗
