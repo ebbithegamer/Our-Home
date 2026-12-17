@@ -22,7 +22,7 @@ Our Homeは、Godot 4で作っているオープンソースのインディー�
 準備中！
 
 ## クレジット
-- @ebbithegamer / @Ebbiisback / Ebbi - 制作、リードプログラマー
+- [@ebbithegamer](https://github.com/ebbithegamer) / @Ebbiisback / Ebbi - 制作、リードプログラマー
 
 ## スペシャルサンクス
 準備中！
